@@ -120,8 +120,9 @@ categories:
       - name: Selene
         url: https://selene.ylked.ch
         description: Menstrual cycle tracking
-        icon: https://selene.ylked.ch/favicon.svg
+        icon: local:selene.svg
         external: true
+        monitor: Selene
         repo: https://github.com/ylked/selene
         tags: [health, cycle]
 
@@ -130,6 +131,7 @@ categories:
         description: Live public transport departures
         icon: https://slide.ylked.ch/icons/icon.svg
         external: true
+        monitor: Slide
         repo: https://github.com/ylked/slide
         tags: [transport]
 
@@ -138,6 +140,7 @@ categories:
         description: Double-entry accounting with AI
         icon: https://finn.ylked.ch/favicon.svg
         external: true
+        monitor: Finn
         repo: https://github.com/ylked/finn
         tags: [finance, accounting]
 
