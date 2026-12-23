@@ -97,6 +97,7 @@
               {% if s.badge %}<span class="badge">{{ s.badge }}</span>{% endif %}
               {% for tag in s.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
               {% if s.local_url %}<a class="lan-link" href="{{ s.local_url }}"{{ target | safe }} title="{{ s.local_url }}">{{ site.labels.lan_link }} ↗</a>{% endif %}
+              {% if s.repo %}<a class="lan-link" href="{{ s.repo }}"{{ target | safe }} title="{{ s.repo }}">{{ site.labels.repo_link }} ↗</a>{% endif %}
             </div>
           </div>
           {% if site.uptime_kuma and s.monitor is not none %}<span class="status" data-state="unknown" role="img" aria-label="Status unknown"></span>{% endif %}

@@ -42,6 +42,7 @@ DEFAULT_LABELS = {
     "search_placeholder": "Search services…",
     "empty": "No service matches that search.",
     "lan_link": "LAN",
+    "repo_link": "Source",
 }
 
 class ConfigError(Exception):
@@ -154,6 +155,7 @@ def normalize_service(entry: object, where: str) -> dict:
         "name": str(name),
         "url": str(url),
         "local_url": entry.get("local_url"),
+        "repo": entry.get("repo"),
         "description": entry.get("description"),
         "external": bool(entry.get("external", False)),
         "badge": entry.get("badge"),

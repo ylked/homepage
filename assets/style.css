@@ -379,6 +379,7 @@ a { color: inherit; }
 }
 
 .lan-link:hover { color: var(--text); border-color: var(--border-strong); }
+.lan-link + .lan-link { margin-left: 0; }
 
 /* --------------------------------------------------------------- status */
 .status {

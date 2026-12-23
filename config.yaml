@@ -25,6 +25,7 @@ site:
     # search_placeholder: Search services…
     # empty: No service matches that search.
     # lan_link: LAN
+    # repo_link: Source
 
 # Each category is a section on the page, shown in this order.
 #
@@ -34,6 +35,7 @@ site:
 #   external     true if it is reachable from the internet (globe icon), false/omitted
 #                for LAN-only (lock icon)
 #   local_url    optional direct LAN address, shown as a small "LAN" link
+#   repo         optional source code URL, shown as a small "Source" link
 #   description  optional one-liner
 #   icon         emoji, di:<name> (dashboard-icons), sh:<name> (selfh.st icons),
 #                si:<name> (simple-icons, monochrome), local:<file> (from icons/, inlined),
@@ -111,6 +113,33 @@ categories:
         description: Custom app
         monitor: Gom
         badge: custom
+
+  - name: My apps
+    icon: 🧩
+    services:
+      - name: Selene
+        url: https://selene.ylked.ch
+        description: Menstrual cycle tracking
+        icon: https://selene.ylked.ch/favicon.svg
+        external: true
+        repo: https://github.com/ylked/selene
+        tags: [health, cycle]
+
+      - name: Slide
+        url: https://slide.ylked.ch
+        description: Live public transport departures
+        icon: https://slide.ylked.ch/icons/icon.svg
+        external: true
+        repo: https://github.com/ylked/slide
+        tags: [transport]
+
+      - name: Finn
+        url: https://finn.ylked.ch
+        description: Double-entry accounting with AI
+        icon: https://finn.ylked.ch/favicon.svg
+        external: true
+        repo: https://github.com/ylked/finn
+        tags: [finance, accounting]
 
   - name: Docs & writing
     icon: 📝
